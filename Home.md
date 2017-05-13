@@ -1,0 +1,1 @@
+Documentation available on Github [pages](http://ceh9.github.io/PackageTemplates/).
